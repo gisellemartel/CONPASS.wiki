@@ -37,10 +37,10 @@ The application has the following structure:
 
 
 # Our current Project File Structure
-.
-├── App.js
-├── CONTRIBUTING.md
-├── README.md
+*.
+*├── App.js
+*├── CONTRIBUTING.md
+*├── README.md
 ├── app.json
 ├── assets
 │   ├── icon.png
