@@ -8,10 +8,10 @@ The application has the following structure:
 
   ## Map Component
   * The map view powered by the Google Maps API. Also contains the Language component
-   ### Language Component
-   * A contextual view which allows the user to change application language when 
+     ### Language Component
+     * A contextual view which allows the user to change application language when 
      Language 
-   * option is selected in Menu Component
+     * option is selected in Menu Component
 
   ## SearchBar Component
   * Contextual Search bar used to search for points of interest on the map and accessing 
