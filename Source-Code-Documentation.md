@@ -37,3 +37,49 @@ The application has the following structure:
 
 
 # Our current Project File Structure
+.
+├── App.js
+├── CONTRIBUTING.md
+├── README.md
+├── app.json
+├── assets
+│   ├── icon.png
+│   ├── polygons
+│   │   └── polygons.js
+│   └── splash.png
+├── babel.config.js
+├── components
+│   ├── home
+│   │   ├── index.js
+│   │   ├── menu
+│   │   │   ├── Language
+│   │   │   │   ├── index.js
+│   │   │   │   ├── languages.js
+│   │   │   │   └── styles.js
+│   │   │   ├── conpass.png
+│   │   │   ├── index.js
+│   │   │   └── styles.js
+│   │   └── styles.js
+│   ├── map
+│   │   ├── index.js
+│   │   └── styles.js
+│   ├── searchBar
+│   │   ├── burger.png
+│   │   ├── index.js
+│   │   └── styles.js
+│   ├── shuttleInformation
+│   │   ├── index.js
+│   │   ├── shuttleLocationService.js
+│   │   ├── shuttleScheduleService.js
+│   │   └── styles.js
+│   ├── switchCampuses
+│   │   ├── index.js
+│   │   └── styles.js
+│   └── withinBuilding
+│       └── index.js
+├── localization-context.js
+├── node_modules
+├── package.json
+├── store
+│   └── index.js
+└── yarn.lock
