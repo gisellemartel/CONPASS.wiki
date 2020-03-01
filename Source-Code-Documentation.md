@@ -34,3 +34,6 @@ The application has the following structure:
   ## WithBuilding Component
   * A component which detects which building on campus that the user is currently 
   located at, based on their device's current location
+
+
+# Our current Project File Structure
