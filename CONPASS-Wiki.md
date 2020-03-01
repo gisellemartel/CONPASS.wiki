@@ -1,5 +1,2 @@
+Welcome to CONPASS - A mobile application built in React-Native that allows users to better navigate through and around Concordia University's George Williams Campus and the Loyola Campus. We provide indoor mappings for the main buildings of the University as well as support for external points of interest and directions functionality. We've also integrated general and custom means of transportation methods for students to choose from when travelling between both campuses. Our app is built on simplicity and follows easy-to-use functionality friendly for existing, new students and Concordia visitors. 
 
-## [Setup & Installation Guide](https://github.com/gisellemartel/CONPASS/wiki/Setup-&-Installation-Guide)
-
-
-## [Source Code Documentation](https://github.com/gisellemartel/CONPASS/wiki/Source-Code-Documentation)
