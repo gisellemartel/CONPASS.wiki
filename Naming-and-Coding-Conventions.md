@@ -6,8 +6,8 @@ use of arrow functions, as seen in each specific case below
 
 ### Component Files
 index.js<br>
-Main.js
-Header.js
+Main.js<br>
+Header.js<br>
 
 ### Render Methods
 renderMethod
@@ -16,17 +16,19 @@ renderMethod
 }
 eventMethodName = () => {//toDO}
 ### Actions
-
+index.js<br>
+todos.js<br>
+navigation.js<br>
 
 ### Reducers
-index.js
-todos.js
-navigation.js
+index.js<br>
+todos.js<br>
+navigation.js<br>
 
 ### Styles
-index.js
-Basic.js
-Theme.js
+index.js<br>
+Basic.js<br>
+Theme.js<br>
 
 
 
