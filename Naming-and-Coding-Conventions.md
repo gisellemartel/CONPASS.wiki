@@ -1,5 +1,8 @@
+# Code Convention
+use CONST for variablesd when possible
+
 # Naming Convention
-use of arrow functions, as seen in each case below
+use of arrow functions, as seen in each specific case below
 
 ### Component Files
 index.js
@@ -14,10 +17,17 @@ renderMethod
 eventMethodName = () => {//toDO}
 ### Actions
 
-### Reducers
-### Styles
 
-Use of Arrow functions
+### Reducers
+index.js
+todos.js
+navigation.js
+
+### Styles
+index.js
+Basic.js
+Theme.js
+
 
 
 ## References
