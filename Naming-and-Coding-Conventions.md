@@ -5,7 +5,7 @@ use CONST for variablesd when possible
 use of arrow functions, as seen in each specific case below
 
 ### Component Files
-index.js
+index.js<br>
 Main.js
 Header.js
 
