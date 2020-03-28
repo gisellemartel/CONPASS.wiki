@@ -1,5 +1,6 @@
 # Code Convention
-use CONST for variablesd when possible
+use CONST for variables when possible to save overhead
+
 
 # Naming Convention
 use of arrow functions, as seen in each specific case below
