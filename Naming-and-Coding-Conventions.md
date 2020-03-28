@@ -11,9 +11,10 @@ Header.js<br>
 
 ### Render Methods
 renderMethod
-### Event Names = () => {
-//toDO
-}
+### Event Names 
+eventName = () => {<br>
+//toDO<br>
+}<br>
 eventMethodName = () => {//toDO}
 ### Actions
 index.js<br>
