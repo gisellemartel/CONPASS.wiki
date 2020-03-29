@@ -1,5 +1,8 @@
 # Code Convention
-use CONST for variables when possible to save overhead
+Declare **Constants** instead of Variables when possible to save overhead
+Initialize State with Constructors instead of Static-Member for readability via consistency
+
+Early Return in Conditional-Statements and not Nested If-Statements, for reduced complexity
 
 
 # Naming Convention
@@ -11,12 +14,13 @@ Main.js<br>
 Header.js<br>
 
 ### Render Methods
-renderMethod
-### Event Names 
-eventName = () => {<br>
+renderMethod= () => {<br>
 //toDO<br>
 }<br>
-eventMethodName = () => {//toDO}
+
+### Event Names 
+eventName = () => {//toDO}<br>
+
 ### Actions
 index.js<br>
 todos.js<br>
