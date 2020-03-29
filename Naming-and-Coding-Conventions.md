@@ -1,7 +1,7 @@
 ### Linter Rules
 Most coding conventions for CONPASS are enforced using the ESLint extension for VS code. The .eslintrc.json file contains the coding conventions that are enforced (these settings change what is normally enforced. For the typical behavior, refer to the resources below). 
-The following reference explains what each rule in the linter file does: https://eslint.org/docs/rules/.
-The following reference explains what react specific rules in the linter file does: https://github.com/yannickcr/eslint-plugin-react
+- The following reference explains what each rule in the linter file does: https://eslint.org/docs/rules/.
+- The following reference explains what react specific rules in the linter file does: https://github.com/yannickcr/eslint-plugin-react
 
 The table below is the rationale for why the rules in the linter file were excluded out of the recommended ones for CONPASS development:
 
@@ -50,7 +50,7 @@ The table below is the rationale for why the rules in the linter file throw erro
 - *Constants*: Use them to avoid injection of random input. (e.g. `circumference = 2 * PI` is clearer than `2 * 3.1415926535`).
 
 ### Comments
-- There are certain instances where comments will be required (e.g. for complex logic where self-documenting variable names are not sufficient on their own). Exercise caution when applying comments, as some comments hurt more than they help).
+There are certain instances where comments will be required (e.g. for complex logic where self-documenting variable names are not sufficient on their own). Exercise caution when applying comments, as some comments hurt more than they help.
 
 **When to use**:
 - *JSDocs*: This is to allow to familiarize themselves with a function in an easier fashion than if it didn't exist. A brief description of what the function does alongside a brief description of each function argument's purpose is sufficient.
