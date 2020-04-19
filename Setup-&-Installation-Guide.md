@@ -9,13 +9,13 @@ https://www.figma.com/proto/o5WsQ4hyBRMp1bXYA9svxH/initial---archive-(dont-delet
 ## Setting up
 1. Clone the repository
 
-1. install Node.js
+1. Install Node.js
 https://nodejs.org/en/download/
 
-2. install expo cli on your machine from your command line <br/>
+2. Install expo cli on your machine from your command line <br/>
 `yarn add global expo-cli`
 
-3. install dependencies <br/>
+3. Install dependencies <br/>
 `yarn install`
 
 ## To run
@@ -24,7 +24,7 @@ https://nodejs.org/en/download/
 android: https://play.google.com/store/apps/details?id=host.exp.exponent
 IOS: https://itunes.com/apps/exponent"
 
-2. start app (see package.json scripts) <br/>
+2. Start app (see package.json scripts) <br/>
 `expo start`
 
 3. Wait about 2 minuites to make sure the localhost is ready
