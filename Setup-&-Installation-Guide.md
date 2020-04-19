@@ -27,7 +27,7 @@ IOS: https://itunes.com/apps/exponent"
 2. Start app (see package.json scripts) <br/>
 `expo start`
 
-3. Wait about 2 minuites to make sure the localhost is ready
+3. Wait about 2 minutes to make sure the localhost is ready
 
 4. Scan the QR code from the localhost by using the expo application from your phone
  
