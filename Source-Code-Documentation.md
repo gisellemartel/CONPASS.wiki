@@ -4,37 +4,42 @@ The application has the following structure:
 # Home Component
 * The main view, contains all the other components listed below.
 
-
   ## Menu Component
   * The sidebar containing app settings and options
- 
+
+   ## SubMenu - Calendar Component
+  * The functionality allows for syncing your google calendar with the application
+
+   ## SubMenu - Accessibility Component
+  * The allows you to turn on and off the accessibility feature of the application 
+
+   ## SubMenu - ShuttleInfo Component
+  * A module containing Concordia shuttle information and shuttle directions between 
+    campuses
+
+   ## SubMenu - Help Component
+  * Displays information on how to use the application 
 
   ## Map Component
   * The map view powered by the Google Maps API. Also contains the Language component
-     ### Language Component
-     * A contextual view which allows the user to change application language when 
-     Language option is selected in Menu Component
-
 
   ## SearchBar Component
   * Contextual Search bar used to search for points of interest on the map and accessing 
   Menu
 
-
-  ## ShuttleInfo Component
-  * A module containing Concordia shuttle information and shuttle directions between 
-  campuses
-
-
-  ## SwitchCampus Component
+  ## Campus Toggle Component
   * A toggle switch which allows the user to quickly switch map view from Loyola to SGW 
   campus and vice-versa
 
+  ## Directions Component
+  * Contains the functionality for showing correct directions to the user 
 
-  ## WithBuilding Component
+  ## Location Component
   * A component which detects which building on campus that the user is currently 
   located at, based on their device's current location
 
+  ## Building Component
+  * A component that is responsible for handling navigation and UI of the indoor mode of the application
 
 # Our Final Project File Structure
 ```
