@@ -36,7 +36,7 @@ The application has the following structure:
   located at, based on their device's current location
 
 
-# Our Project File Structure
+# Our Final Project File Structure
 ```
 .
 ├── App.js
