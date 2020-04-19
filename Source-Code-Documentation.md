@@ -58,13 +58,70 @@ The application has the following structure:
 │   │   ├── currentLocation.png
 │   │   ├── destination.png
 │   │   ├── directions.png
+│   │   ├── downarrow.png
 │   │   ├── icon.png
+│   │   ├── info.png
+│   │   ├── locate-me.png
+│   │   ├── oldConpass.png
 │   │   ├── quit.png
 │   │   ├── splash.png
+│   │   ├── splashScreen.png
 │   │   ├── timeHortons.jpg
 │   │   └── walk.png
 │   ├── polygons
 │   │   ├── images
+│   │   │   ├── CjCafe.jpg
+│   │   │   ├── GreyNuns.jpg
+│   │   │   ├── HBuilding.jpg
+│   │   │   ├── HingstonCafe.jpg
+│   │   │   ├── LbCafe.jpeg
+│   │   │   ├── TimHortons.jpg
+│   │   │   ├── adBuilding.jpg
+│   │   │   ├── bBuilding.png
+│   │   │   ├── bhBuilding.jpg
+│   │   │   ├── centralBuilding.jpg
+│   │   │   ├── ciBuilding.png
+│   │   │   ├── cjBuilding.jpg
+│   │   │   ├── clBuilding.png
+│   │   │   ├── dBuilding.jpg
+│   │   │   ├── enBuilding.png
+│   │   │   ├── erBuilding.jpg
+│   │   │   ├── ev-building.jpg
+│   │   │   ├── faBuilding.jpg
+│   │   │   ├── fbBuilding.jpg
+│   │   │   ├── fcBuilding.jpg
+│   │   │   ├── fgBuilding.jpg
+│   │   │   ├── geBuilding.jpg
+│   │   │   ├── gmBuilding.jpg
+│   │   │   ├── greyNunsDine.jpg
+│   │   │   ├── gsBuilding.jpg
+│   │   │   ├── hallCafe.jpg
+│   │   │   ├── hbBuilding.jpg
+│   │   │   ├── hiveCafe.jpg
+│   │   │   ├── huBuilding.jpg
+│   │   │   ├── jrBuilding.jpg
+│   │   │   ├── lbBuilding.jpg
+│   │   │   ├── ldBuilding.png
+│   │   │   ├── mBuilding.jpg
+│   │   │   ├── mbBuilding.jpg
+│   │   │   ├── miBuilding.png
+│   │   │   ├── muBuilding.png
+│   │   │   ├── pcBuilding.jpeg
+│   │   │   ├── psBuilding.jpg
+│   │   │   ├── pyBuilding.jpg
+│   │   │   ├── rBuilding.png
+│   │   │   ├── raBuilding.jpg
+│   │   │   ├── sBuilding.png
+│   │   │   ├── sbBuilding.png
+│   │   │   ├── spBuilding.jpg
+│   │   │   ├── starbucks.jpg
+│   │   │   ├── tBuilding.png
+│   │   │   ├── taBuilding.jpg
+│   │   │   ├── tdBuilding.jpg
+│   │   │   ├── vBuilding.png
+│   │   │   ├── vaBuilding.jpg
+│   │   │   ├── vlBuilding.png
+│   │   │   └── xBuilding.png
 │   │   └── polygons.js
 │   └── svg
 │       ├── hall-8.svg
@@ -73,17 +130,41 @@ The application has the following structure:
 │       └── vl-2.svg
 ├── babel.config.js
 ├── components
-│   ├── addresses
+│   ├── buildingInfoModal
+│   │   ├── index.js
+│   │   └── styles.js
+│   ├── buildings
+│   │   ├── buildingView
+│   │   │   ├── buildingWithFloors
+│   │   │   │   ├── index.js
+│   │   │   │   └── styles.js
+│   │   │   ├── index.js
+│   │   │   └── styles.js
+│   │   └── floorPlans
+│   │       ├── H
+│   │       │   ├── Hall1.js
+│   │       │   ├── Hall10.js
+│   │       │   ├── Hall11.js
+│   │       │   ├── Hall12.js
+│   │       │   ├── Hall13.js
+│   │       │   ├── Hall2.js
+│   │       │   ├── Hall3.js
+│   │       │   ├── Hall4.js
+│   │       │   ├── Hall5.js
+│   │       │   ├── Hall6.js
+│   │       │   ├── Hall7.js
+│   │       │   ├── Hall8.js
+│   │       │   └── Hall9.js
+│   │       ├── VL
+│   │       │   ├── Vl1.js
+│   │       │   └── Vl2.js
+│   │       ├── floorPlanRepository.js
+│   │       └── index.js
+│   ├── campusToggle
+│   │   ├── index.js
+│   │   └── styles.js
+│   ├── directions
 │   │   ├── backButton
-│   │   │   ├── index.js
-│   │   │   └── styles.js
-│   │   ├── bike
-│   │   │   ├── index.js
-│   │   │   └── styles.js
-│   │   ├── bus
-│   │   │   ├── index.js
-│   │   │   └── styles.js
-│   │   ├── car
 │   │   │   ├── index.js
 │   │   │   └── styles.js
 │   │   ├── currentLocation
@@ -92,83 +173,114 @@ The application has the following structure:
 │   │   ├── destination
 │   │   │   ├── index.js
 │   │   │   └── styles.js
-│   │   ├── index.js
-│   │   ├── styles.js
-│   │   └── walking
-│   │       ├── index.js
-│   │       └── styles.js
-│   ├── home
-│   │   ├── index.js
-│   │   ├── menu
+│   │   ├── destinationSearchBar
 │   │   │   ├── index.js
-│   │   │   ├── shuttleBusSchedule
-│   │   │   │   ├── index.js
-│   │   │   │   ├── shuttleScheduleService.js
-│   │   │   │   └── styles.js
 │   │   │   └── styles.js
+│   │   ├── indoorDestinationSearchBar
+│   │   │   ├── index.js
+│   │   │   └── styles.js
+│   │   ├── indoorDirections
+│   │   │   ├── index.js
+│   │   │   └── styles.js
+│   │   ├── indoorMapSearchBar
+│   │   │   ├── index.js
+│   │   │   └── styles.js
+│   │   └── outdoorDirections
+│   │       ├── bike
+│   │       │   ├── index.js
+│   │       │   └── styles.js
+│   │       ├── bus
+│   │       │   ├── index.js
+│   │       │   └── styles.js
+│   │       ├── car
+│   │       │   ├── index.js
+│   │       │   └── styles.js
+│   │       ├── index.js
+│   │       ├── shuttleInformation
+│   │       │   ├── index.js
+│   │       │   ├── shuttleLocationService.js
+│   │       │   └── styles.js
+│   │       ├── styles.js
+│   │       └── walking
+│   │           ├── index.js
+│   │           └── styles.js
+│   ├── home
+│   │   ├── generateIndoorPredictionsForSearchBar.js
+│   │   ├── index.js
 │   │   └── styles.js
-│   ├── indoorPlans
-│   │   ├── buildingComponents
-│   │   │   ├── H
-│   │   │   │   ├── Hall8.js
-│   │   │   │   └── Hall9.js
-│   │   │   └── VL
-│   │   │       ├── Vl1.js
-│   │   │       └── Vl2.js
-│   │   ├── buildingRepository.js
-│   │   └── index.js
 │   ├── location
 │   │   ├── LocationServices.js
 │   │   ├── index.js
-│   │   ├── locate-me.png
 │   │   └── styles.js
 │   ├── map
-│   │   ├── building
-│   │   │   ├── buildingNoFloors
-│   │   │   │   ├── index.js
-│   │   │   │   └── styles.js
-│   │   │   ├── buildingWithFloors
-│   │   │   │   ├── dijkstraPathfinder.js
-│   │   │   │   ├── index.js
-│   │   │   │   └── styles.js
-│   │   │   └── index.js
 │   │   ├── customPolygon
 │   │   │   └── index.js
 │   │   ├── index.js
 │   │   └── styles.js
-│   ├── searchBar
+│   ├── mapSearchBar
 │   │   ├── index.js
 │   │   └── styles.js
-│   ├── searchBarDestination
+│   ├── menu
+│   │   ├── calendar
+│   │   │   ├── Screens
+│   │   │   │   ├── DashboardScreen
+│   │   │   │   │   ├── index.js
+│   │   │   │   │   └── styles.js
+│   │   │   │   ├── FetchScreen
+│   │   │   │   │   ├── CheckboxGroup.js
+│   │   │   │   │   ├── index.js
+│   │   │   │   │   └── styles.js
+│   │   │   │   ├── LoadingScreen
+│   │   │   │   │   ├── index.js
+│   │   │   │   │   └── styles.js
+│   │   │   │   └── LoginScreen
+│   │   │   │       ├── button.png
+│   │   │   │       ├── index.js
+│   │   │   │       └── styles.js
+│   │   │   └── index.js
+│   │   ├── help
+│   │   │   ├── helpInformation.js
+│   │   │   ├── helpPage
+│   │   │   │   ├── index.js
+│   │   │   │   └── styles.js
+│   │   │   └── helpTemplate
+│   │   │       ├── index.js
+│   │   │       └── styles.js
 │   │   ├── index.js
-│   │   └── styles.js
-│   ├── setPath
-│   │   ├── index.js
-│   │   └── styles.js
-│   ├── shuttleInformation
-│   │   ├── index.js
-│   │   ├── shuttleLocationService.js
-│   │   └── styles.js
-│   ├── suggestions
-│   │   ├── closeButton
+│   │   ├── shuttleBusSchedule
 │   │   │   ├── index.js
+│   │   │   ├── shuttleScheduleService.js
 │   │   │   └── styles.js
-│   │   ├── index.js
 │   │   └── styles.js
-│   ├── switchCampuses
-│   │   ├── index.js
-│   │   └── styles.js
-│   └── withinBuilding
-│       └── index.js
+│   └── pathPolyline
+│       ├── index.js
+│       └── styles.js
+├── firebase.config.js
 ├── indoor_directions_modules
-│   ├── BuildingFloorPlanCoordinates.js
 │   ├── buildings
 │   │   ├── H
+│   │   │   ├── Hall10FloorPlanCoordinates.js
+│   │   │   ├── Hall11FloorPlanCoordinates.js
+│   │   │   ├── Hall12FloorPlanCoordinates.js
+│   │   │   ├── Hall13FloorPlanCoordinates.js
+│   │   │   ├── Hall1FloorPlanCoordinates.js
+│   │   │   ├── Hall2FloorPlanCoordinates.js
+│   │   │   ├── Hall3FloorPlanCoordinates.js
+│   │   │   ├── Hall4FloorPlanCoordinates.js
+│   │   │   ├── Hall5FloorPlanCoordinates.js
+│   │   │   ├── Hall6FloorPlanCoordinates.js
+│   │   │   ├── Hall7FloorPlanCoordinates.js
 │   │   │   ├── Hall8FloorPlanCoordinates.js
-│   │   │   └── Hall9FloorPlanCoordinates.js
+│   │   │   ├── Hall9FloorPlanCoordinates.js
+│   │   │   └── HallBuildingRooms.js
 │   │   └── VL
+│   │       ├── VLBuildingRooms.js
 │   │       ├── Vl1FloorPlanCoordinates.js
 │   │       └── Vl2FloorPlanCoordinates.js
+│   ├── dijkstraPathfinder.js
+│   ├── distanceBetweenTwoNodes.js
+│   ├── fetchBuildingRooms.js
+│   ├── floorWaypointFinder.js
 │   ├── graphRepository.js
 │   └── scripts
 │       ├── SvgTextUpdateScript.py
@@ -180,18 +292,30 @@ The application has the following structure:
 ├── package.json
 ├── setup-tests.js
 ├── store
+│   ├── actionTypes.js
+│   ├── actions.js
+│   ├── constants.js
 │   └── index.js
 ├── tests
-│   ├── addresses.test.js
-│   ├── building.test.js
+│   ├── buildingView.test.js
 │   ├── buildingWithFloors.test.js
-│   ├── generateBuilding.test.js
+│   ├── calendar.test.js
+│   ├── campusToggle.test.js
+│   ├── customPolygon.test.js
+│   ├── destinationSearchBar.test.js
+│   ├── fetchBuildingRooms.test.js
+│   ├── fetchScreen.test.js
+│   ├── generateFloorPlan.test.js
+│   ├── helpPage.test.js
 │   ├── indoorDirections.test.js
+│   ├── indoorShortestPath.test.js
 │   ├── location.test.js
-│   ├── searchBar.test.js
-│   ├── searchBarDestination.test.js
+│   ├── loginScreen.test.js
+│   ├── mapSearchBar.test.js
+│   ├── outdoorDirections.test.js
+│   ├── reduxActions.test.js
 │   ├── shuttleSchedule.test.js
-│   ├── switchCampuses.test.js
+│   ├── syncMultipleCalendars.test.js
 │   └── theMap.test.js
 ├── web-build
 │   └── register-service-worker.js
